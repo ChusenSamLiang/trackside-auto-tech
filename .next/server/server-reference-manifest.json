@@ -1,0 +1,21 @@
+{
+  "node": {
+    "607e02a727d6ede50fb3e8316442e88f233b3ae72d": {
+      "workers": {
+        "app/page": {
+          "moduleId": 36827,
+          "async": false,
+          "exportedName": "requestServiceAction",
+          "filename": "lib/actions.ts"
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "lib/actions.ts",
+      "exportedName": "requestServiceAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "0hrtK/FNiXAol1iBcU9c3XAZd3j/83WziYEj4CwkeQc="
+}
